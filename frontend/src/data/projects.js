@@ -1,7 +1,7 @@
-import project1 from '../assets/project1.png'
-import project2 from '../assets/project2.png'
-import winter_collection from '../assets/winter_collection.png'
-import grocery_shop from '../assets/grocery_shop.png'
+import project1 from '../assets/project1.webp'
+import project2 from '../assets/project2.webp'
+import winter_collection from '../assets/winter_collection.webp'
+import grocery_shop from '../assets/grocery_shop.webp'
 
 
 export const projects = [

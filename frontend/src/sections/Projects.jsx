@@ -88,11 +88,13 @@ export default function Projects() {
               onClick={() => setSelected(project)}
               className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 backdrop-blur-sm hover:border-white/20 transition-all duration-300 cursor-pointer"
             >
-              <div className="relative h-52 overflow-hidden">
+              <div className="relative h-52 overflow-hidden bg-gray-800/60">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  loading="lazy"
+                  decoding="async"
+                  className="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gray-950/40 group-hover:bg-gray-950/65 transition-colors duration-300" />
                 <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -147,7 +149,13 @@ export default function Projects() {
             >
               {/* Modal image */}
               <div className="relative h-48 overflow-hidden">
-                <img src={selected.image} alt={selected.title} className="w-full h-full object-cover" />
+                <img
+                src={selected.image}
+                alt={selected.title}
+                loading="eager"
+                decoding="async"
+                className="w-full h-full object-cover"
+              />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-900 via-gray-900/40 to-transparent" />
                 <span className="absolute top-3 left-4 px-3 py-1 rounded-full bg-gray-950/70 backdrop-blur-sm text-xs text-gray-300 border border-white/10">
                   {selected.category}
